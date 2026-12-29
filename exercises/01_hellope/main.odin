@@ -18,7 +18,7 @@ package hellope_01
 import "core:fmt"
 
 
-// every odin program must have a main procedure. If you have come from other languages
+// Every odin program must have a main procedure. If you have come from other languages
 // then a procedure in odin is just a function.
 // The program execution stars from the main procedure and ends when the main procedure exits.
 
@@ -29,7 +29,24 @@ main :: proc() {
 	// But there is an error... do you see it?
 	// compile the program and see
 	//
+	//  use `odin run main.odin -file` (in the current directory)
+	//  or you can use
+	//  `odin run .` to run the folder
+	//
 	// println is a part of the fmt package. Hence, to print it, we must call it from the fmt package
 	// use fmt.println() instead to make it work
 	// (I have given you the answer this ime because it is your first exercise)
+
+
+	/// printfln can be used to print formatted text
+	printfln(
+		"Hello, This language is %s, and we are solving the %dst exercise of %s",
+		"odin",
+		1,
+		"thor",
+	) // it has the same issue.. lets see if you have been paying attention
+
+	// note that %s means a string will be put instead of the `%s` there. To put it simply, strings are just the letters you put inside double quotes (for now)
+	// and %d means it is an integer you put there.. I am sure i do not have to tell you what an integer is :)
+
 } // program exits here as the main proc ends
