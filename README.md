@@ -1,8 +1,8 @@
 # Thor - Odinlings :)
 
 
-`Thor` is a repository made for you to learn the wonderful `odin`.
-It takes you sequentially through broken code, explains everything to you, and makes you fix it
+`Thor` is a repository made for you to learn the wonderful `odin` language.
+It takes you sequentially through broken code, explains everything to you, and makes you fix it.
 This repository is for both beginners who have never coded before, and programmers who are curious about this language
 
 ## Version
@@ -19,8 +19,7 @@ Clone this repository using:
 git clone git@github.com:ka1rav6/thor-odinlings.git # through the SSH 
 ```
 
-To download the odin language compiler, you can start here:
-(https://odin-lang.org/docs/install/) [ https://odin-lang.org/docs/install/ ]
+To download the odin language compiler, you can start here:  https://odin-lang.org/docs/install/ 
 
 ## Exercises
 
